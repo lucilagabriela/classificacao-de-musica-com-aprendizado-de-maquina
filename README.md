@@ -105,3 +105,4 @@ Já as menos usadas foram *time_signature*, *explicit* e *mode*. Na regressão l
 
 - Spotify Tracks Dataset (maharshipandya), Kaggle: https://www.kaggle.com/datasets/maharshipandya/-spotify-tracks-dataset
 - Belcic, Ivan. O que é classificação no aprendizado de máquina? 2024. Disponível em: https://www.ibm.com/br-pt/think/topics/classification-machine-learning
+- Lee, Fangfang. O que é regressão logística? 2025. Disponível em: https://www.ibm.com/br-pt/think/topics/logistic-regression
