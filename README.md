@@ -12,7 +12,7 @@ Repositório do trabalho da disciplina de Deep Learning, da Universidade Federal
 
 Serviços de streaming organizam milhões de músicas por gênero, como rock, pop ou samba. Essas informações nem sempre são confiáveis, porque muitas vezes são preenchidas à mão ou vêm de dados incompletos.
 
-Este trabalho testa se é possível descobrir o gênero de uma música usando apenas as medidas de som que o Spotify calcula para cada faixa. Foi comparado dois métodos de aprendizado de máquina: a regressão logística, que é simples, e a Random Forest, que combina muitas árvores de decisão.
+Este trabalho testa se é possível descobrir o gênero de uma música usando apenas as medidas de som que o Spotify calcula para cada faixa. Foram comparados dois métodos de aprendizado de máquina: a regressão logística, que é simples, e a Random Forest, que combina muitas árvores de decisão.
 
 O problema é uma **classificação**: para cada música, o programa escolhe um entre 10 gêneros.
 
@@ -22,10 +22,10 @@ O problema é uma **classificação**: para cada música, o programa escolhe um 
 - **Tamanho original:** 114.000 músicas e 114 gêneros.
 - **Gêneros usados:** 10 gêneros bem diferentes entre si: pop, rock, hip-hop, jazz, classical, electronic, metal, country, reggae e samba.
 - **Limpeza:**
-  - Removi a coluna de índice, que não traz informação sobre a música.
-  - Removi a música com dados faltando (uma linha, com artista, álbum e nome vazios).
-  - Mantive só os 10 gêneros escolhidos.
-  - Removi músicas repetidas, mantendo a primeira aparição de cada uma.
+  - Coluna de índice removida, por não trazer informação sobre a música.
+  - Música com dados faltando removida (uma linha, com artista, álbum e nome vazios).
+  - Mantidos apenas os 10 gêneros escolhidos.
+  - Músicas repetidas removidas, mantendo a primeira aparição de cada uma.
 - **Resultado final:** 9.458 músicas, entre 836 e 1.000 por gênero. Os gêneros estão equilibrados.
 - **Medidas usadas:** 14 medidas de som, como duração, energia, volume, dançabilidade, acústica e ritmo (*tempo*). A popularidade foi deixada de fora, porque não mede o som.
 - **Divisão:** 70% para treino (6.620 músicas), 15% para validação (1.419) e 15% para teste (1.419). A divisão mantém a mesma proporção de cada gênero em todas as partes e usa sempre o mesmo sorteio (`random_state=42`).
@@ -97,7 +97,7 @@ Já as menos usadas foram *time_signature*, *explicit* e *mode*. Na regressão l
 
 - As medidas de som vêm prontas do Spotify. Por isso, o trabalho não analisa diretamente o áudio.
 - Os gêneros vêm da base de dados e podem ter erros. Uma música pode pertencer a mais de um gênero, e aqui foi mantido apenas um deles.
-- Os resultados vêm de uma única divisão entre treino, validação e teste. Não foi testado várias divisões nem várias configurações dos modelos.
+- Os resultados vêm de uma única divisão entre treino, validação e teste. Não foram testadas várias divisões nem várias configurações dos modelos.
 - A Random Forest foi escolhida com base na validação. O teste foi usado uma única vez para cada modelo, para a nota final.
 - A importância das medidas mostra quanto cada uma foi usada, mas não indica a direção do efeito. A regressão logística mostra a direção pelos pesos.
 
