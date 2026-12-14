@@ -12,7 +12,7 @@ Repositório do trabalho da disciplina de Deep Learning, da Universidade Federal
 
 Serviços de streaming organizam milhões de músicas por gênero, como rock, pop ou samba. Essas informações nem sempre são confiáveis, porque muitas vezes são preenchidas à mão ou vêm de dados incompletos.
 
-Este trabalho testa se é possível descobrir o gênero de uma música usando apenas as medidas de som que o Spotify calcula para cada faixa. Foram comparados três métodos de aprendizado de máquina: a regressão logística, que é simples; a Random Forest, que combina muitas árvores de decisão; e uma rede neural do tipo perceptron multicamadas (MLP), que é a parte de Deep Learning do trabalho.
+Este trabalho testa se é possível descobrir o gênero de uma música usando apenas as medidas de som que o Spotify calcula para cada faixa. Foram comparados três métodos de aprendizado de máquina: a regressão logística, que é simples; a Random Forest, que combina muitas árvores de decisão; e uma rede neural do tipo perceptron multicamadas (MLP).
 
 O problema é uma **classificação**: para cada música, o programa escolhe um entre 10 gêneros.
 
@@ -84,7 +84,7 @@ Classical e metal foram os gêneros mais bem classificados pelos três modelos, 
 
 - **Regressão logística:** rock foi confundido com country 45 vezes, e hip-hop com reggae 40 vezes.
 - **Random Forest:** electronic foi confundido com hip-hop 20 vezes, hip-hop com reggae 20 vezes e hip-hop com pop 19 vezes.
-- **MLP:** [preencher após conferir a matriz de confusão da MLP, com os dois erros mais frequentes]
+- **MLP:** reggae foi confundido com hip-hop 33 vezes, e country foi confundido com rock 21 vezes.
 
 Os erros mais comuns acontecem entre pares de gêneros que os modelos têm dificuldade de separar.
 
