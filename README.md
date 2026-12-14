@@ -99,7 +99,13 @@ As medidas que as árvores mais usaram foram:
 
 Já as menos usadas foram *time_signature*, *explicit* e *mode*. Na regressão logística, acústica, dançabilidade, energia e volume também aparecem entre os pesos mais fortes. Essa coincidência sugere que essas medidas são importantes para separar os gêneros, mas não prova que elas causam a diferença entre eles. A MLP não tem uma medida de importância direta, por isso não entra nesta comparação.
 
-## 5. Referências
+## 5. Conclusões
+- Os melhores resultados foram, respectivamente, da Random Forest (70%), MLP (60%) e Regressão logística (51%).
+- Os gêneros melhores classificados foram classical e rock.
+  - Provavelmente porque têm características mais marcantes.
+- Gêneros com ritmo e volume parecidos provavelmente se confundem.
+
+## 6. Referências
 
 - Spotify Tracks Dataset (maharshipandya), Kaggle: https://www.kaggle.com/datasets/maharshipandya/-spotify-tracks-dataset
 - Belcic, Ivan. O que é classificação no aprendizado de máquina? 2024. Disponível em: https://www.ibm.com/br-pt/think/topics/classification-machine-learning
