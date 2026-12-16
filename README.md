@@ -37,13 +37,19 @@ O problema é uma **classificação**: para cada música, o programa escolhe um 
 
 Modelo simples de classificação. Para cada gênero, ele calcula uma pontuação somando as medidas com pesos, e escolhe o gênero com a maior pontuação. Serve como ponto de comparação.
 
+![Matriz de confusão da Regressão Logística](Gráficos/matriz-de-confusao-rl.png)
+
 ### 3.2 Random Forest
 
 Conjunto de 200 árvores de decisão. Cada árvore faz perguntas sobre as medidas (por exemplo, "a energia é maior que 0,6?") e dá um voto. O gênero final é o mais votado. Como cada árvore aprende com uma parte diferente dos dados, o conjunto costuma errar menos do que uma árvore sozinha.
 
+![Matriz de confusão da Random Forest](Gráficos/matriz-de-confusao-rf.png)
+
 ### 3.3 Rede neural (MLP)
 
 Rede neural com duas camadas escondidas, de 64 e 32 neurônios, e função de ativação ReLU. Cada neurônio faz uma soma ponderada das entradas e aplica a ReLU, que transforma valores negativos em zero. Durante o treino, os pesos são ajustados a cada época, para reduzir o erro (*loss*) nas músicas de treino. O treino foi limitado a 300 épocas. Os tamanhos das camadas foram escolhidos como ponto de partida, sem ajuste fino.
+
+![Matriz de confusão da Rede Neural MLP](Gráficos/matriz-de-confusao-mlp.png)
 
 ### 3.4 Métricas
 
@@ -62,6 +68,8 @@ Rede neural com duas camadas escondidas, de 64 e 32 neurônios, e função de at
 | MLP | 0,6089 | 0,6022 | 0,5962 | 0,5920 |
 
 A Random Forest acertou cerca de 18 pontos percentuais a mais que a regressão logística no teste. A MLP ficou no meio: cerca de 9 pontos acima da regressão logística e cerca de 10 pontos abaixo da Random Forest. Nos três modelos, os resultados na validação e no teste são parecidos, o que indica que eles não decoraram os dados de treino.
+
+![Resultado dos três métodos](Gráficos/resultado-3-metodos.png)
 
 ### 4.2 Desempenho por gênero no teste
 
